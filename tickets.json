@@ -1,0 +1,22 @@
+[
+  {"id":"T01","text":"I forgot my password. Only my account is affected.","category":"access","urgency":"routine"},
+  {"id":"T02","text":"Everyone on the morning shift is locked out. No dispatch work can start.","category":"access","urgency":"urgent"},
+  {"id":"T03","text":"My new teammate needs permission to view the inventory dashboard.","category":"access","urgency":"routine"},
+  {"id":"T04","text":"The sign-in page rejects my valid code, but I can use the backup workstation.","category":"access","urgency":"routine"},
+  {"id":"T05","text":"Two invoices show the same charge for one delivery.","category":"billing","urgency":"routine"},
+  {"id":"T06","text":"Please correct the amount on one invoice before next week's review.","category":"billing","urgency":"routine"},
+  {"id":"T07","text":"The tariff on yesterday's receipt differs from the agreed price.","category":"billing","urgency":"routine"},
+  {"id":"T08","text":"A duplicate charge is blocking the release of every shipment in today's batch.","category":"billing","urgency":"urgent"},
+  {"id":"T09","text":"The export failed. I can still see the report on screen.","category":"reporting","urgency":"routine"},
+  {"id":"T10","text":"The dashboard shows yesterday's totals. Today's work can continue.","category":"reporting","urgency":"routine"},
+  {"id":"T11","text":"The weekly CSV has no column headers. I can rebuild it manually.","category":"reporting","urgency":"routine"},
+  {"id":"T12","text":"The report is missing for all dispatchers. Nobody can release any shipment and there is no backup.","category":"reporting","urgency":"urgent"},
+  {"id":"T13","text":"The API returned no status for one delivery. Staff entered the status manually.","category":"integration","urgency":"routine"},
+  {"id":"T14","text":"All messages stopped reaching the scheduling system, halting dispatch. No workaround is available.","category":"integration","urgency":"urgent"},
+  {"id":"T15","text":"The webhook is delayed for one record. Other records are current and work continues.","category":"integration","urgency":"routine"},
+  {"id":"T16","text":"A delivery event arrived twice in the other application. The duplicate is isolated.","category":"integration","urgency":"routine"},
+  {"id":"T17","text":"What is the procedure for requesting new equipment?","category":"other","urgency":"routine"},
+  {"id":"T18","text":"A printer in the break room displays an error. There is another printer available.","category":"other","urgency":"routine"},
+  {"id":"T19","text":"The training guide mentions the word invoice. Please update its cover image.","category":"other","urgency":"routine"},
+  {"id":"T20","text":"The scheduling app freezes for everyone. All departures are blocked and no manual process exists.","category":"other","urgency":"urgent"}
+]
